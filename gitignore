@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Local env / secrets (if you ever add any)
+.env
+.env.local
+
+# Vercel
+.vercel
